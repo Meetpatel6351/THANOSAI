@@ -1,0 +1,24 @@
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Local app data
+chat_history*.json
+
+# Build artifacts
+dist/
+build/
+*.egg-info/

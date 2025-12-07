@@ -1,0 +1,8 @@
+customtkinter
+python-dotenv
+google-generativeai
+pygame
+SpeechRecognition
+pyaudio
+requests
+pillow
