@@ -50,7 +50,7 @@ LICENSE
 ### Quick Setup
 ```bash
 # Clone the repository
-git clone https://github.com/Meetpatel6351/THANOSAI
+git clone https://github.com/Meetpatel6351/THANOSAI.git
 cd THANOSAI
 
 # Create and activate virtual environment
